@@ -1,0 +1,14 @@
+{
+  "name": "t2",
+  "appName": "T2",
+  "version": "1.0.0",
+  "description": "T2 diagnostics module",
+  "packageType": "mods",
+  "tizenAppId": "X1pKpFCiUu.PlutoTV",
+  "websiteURL": "https://pluto.tv",
+  "main": "dist/userScript.js",
+  "evaluateScriptOnDocumentStart": true,
+  "keys": [],
+  "author": "REAudit",
+  "license": "MIT"
+}
